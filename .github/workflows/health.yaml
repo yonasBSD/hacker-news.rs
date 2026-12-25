@@ -44,7 +44,7 @@ jobs:
         with:
           toolchain: nightly
       - name: Install cargo-binstall
-        uses: cargo-bins/cargo-binstall@8a2045612414e945291083f820cd50b4d8fc2218 # v1.26.0
+        uses: cargo-bins/cargo-binstall@7798e8ee46eeeed4ee36147331e6e758adb40222 # v1.31.0
       - name: Install and Run cargo-outdated
         run: |
           cargo binstall -y cargo-outdated
